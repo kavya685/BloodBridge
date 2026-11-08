@@ -16,7 +16,7 @@ public class JwtService {
 
     private final SecretKey secretKey;
 
-    public JwtService(@Value("${JWT_SECRET:BloodBridgeSuperSecretKeyForJwtAuthentication2026BloodBridgeSecureRandomKey}") String secret) {
+    public JwtService(@Value("${JWT_SECRET:(use token that you generate)}") String secret) {
         this.secretKey = Keys.hmacShaKeyFor(Base64.getEncoder().encode(secret.getBytes()));
     }
 
