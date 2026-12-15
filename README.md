@@ -11,7 +11,19 @@
 
 **A mission-critical blood donation platform bridging hospitals, eligible donors, and administrators during emergency blood shortages.**
 
-[Features](#-key-features) • [Workflow](#-workflow) • [Tech Stack](#-tech-stack) • [Setup Guide](#-getting-started) • [API Endpoints](#-api-architecture)
+[Preview](#-preview) • [Features](#-key-features) • [Workflow](#-workflow-overview) • [Tech Stack](#-tech-stack) • [Setup Guide](#-getting-started) • [API Endpoints](#-api-architecture)
+
+</div>
+
+---
+
+## 📸 Preview
+
+<div align="center">
+
+![BloodBridge Home Page](docs/screenshots/home.png)
+
+*BloodBridge landing page featuring real-time emergency network alerts, live blood request feed, and quick-access donor & hospital portals.*
 
 </div>
 
